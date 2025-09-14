@@ -1,0 +1,92 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2em; /* 75% larger than normal (optional) */
+  margin-bottom: 30px;
+}
+
+/* Container to hold all boxes */
+.container {
+  width: 100%;
+}
+
+/* Section box styles */
+.section-box {
+  border: 1px solid black;
+  background-color: #f2f2f2;
+  padding: 20px;
+  margin: 10px;
+  position: relative;
+}
+
+/* Section title */
+.section-title {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background-color: #d9d9d9;
+  border: 1px solid black;
+  padding: 5px 10px;
+  font-size: 1.25em; /* 25% larger than text */
+  font-weight: bold;
+}
+
+/* Different background colors for each section title */
+.chicken {
+  background-color: #ffcccb;
+}
+
+.beef {
+  background-color: #f4a460;
+}
+
+.sushi {
+  background-color: #add8e6;
+}
+
+/* Responsive Layout */
+
+/* Desktop: 992px and above */
+@media (min-width: 992px) {
+  .section-box {
+    float: left;
+    width: 31.33%;
+    margin: 1%;
+    height: 250px;
+  }
+}
+
+/* Tablet: 768px to 991px */
+@media (min-width: 768px) and (max-width: 991px) {
+  .section-box {
+    float: left;
+    width: 47%;
+    margin: 1.5%;
+    height: 250px;
+  }
+
+  .section-box:nth-child(3) {
+    width: 96%;
+    margin: 1.5% 2%;
+  }
+}
+
+/* Mobile: 767px and below */
+@media (max-width: 767px) {
+  .section-box {
+    width: 100%;
+    margin-bottom: 20px;
+    height: auto;
+  }
+}
